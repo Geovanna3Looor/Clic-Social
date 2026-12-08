@@ -28,25 +28,25 @@ export const FREE_SAMPLE_OPTIONS = [
 export type FreeSampleId = (typeof FREE_SAMPLE_OPTIONS)[number]['id'];
 
 export const HERO_STUDIO_IMAGE =
-  '/src/assets/images/clic_social_hero_studio_1796717869520.jpg';
+  './src/assets/images/clic_social_hero_studio_1796717869520.jpg';
 
 export const ANTES_AMATEUR_IMAGE =
-  '/src/assets/images/antes_foto_oscura_1796718259585.jpg';
+  './src/assets/images/antes_foto_oscura_1796718259585.jpg';
 
 export const LIFESTYLE_STYLING_IMAGE =
-  '/src/assets/images/feed_lifestyle_styling_1796718260944.jpg';
+  './src/assets/images/feed_lifestyle_styling_1796718260944.jpg';
 
 export const ENTREGA_EMPAQUE_IMAGE =
-  '/src/assets/images/feed_entrega_empaque_1796718260546.jpg';
+  './src/assets/images/feed_entrega_empaque_1796718260546.jpg';
 
 export const BELLEZA_REAL_IMAGE =
-  '/src/assets/images/belleza_tratamiento_real_1796718261395.jpg';
+  './src/assets/images/belleza_tratamiento_real_1796718261395.jpg';
 
 export const SOLUCION_DISENO_IMAGE =
-  '/src/assets/images/solucion_diseno_canva_1796718261955.jpg';
+  './src/assets/images/solucion_diseno_canva_1796718261955.jpg';
 
 export const SOLUCION_WEB_IMAGE =
-  '/src/assets/images/solucion_web_movil_1796718262069.jpg';
+  './src/assets/images/solucion_web_movil_1796718262069.jpg';
 
 export interface CatalogItem {
   id: string;
@@ -94,7 +94,7 @@ export const NICHES: NicheExample[] = [
     brandName: 'Brisa Boutique',
     handle: '@brisaboutique.ec',
     city: 'Guayaquil',
-    image: '/src/assets/images/niche_ropa_boutique_1796717868439.jpg',
+    image: './src/assets/images/niche_ropa_boutique_1796717868439.jpg',
     imageAlt:
       'Conjunto de lino color menta con cartera tejida y gafas de sol para Brisa Boutique',
     palette: ['#FF78C4', '#9DF3E2', '#0E1238', '#FFE5D0'],
@@ -114,7 +114,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Llegó la nueva colección de lino fresco. Pide tu talla favorita por DM o en nuestro catálogo web.',
         cta: 'Link en bio para pedir',
-        image: '/src/assets/images/niche_ropa_boutique_1796717868439.jpg',
+        image: './src/assets/images/niche_ropa_boutique_1796717868439.jpg',
       },
       {
         title: 'Cómo combinar tu set',
@@ -125,7 +125,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Del trabajo a una salida con las mismas 2 piezas. Guarda este carrusel para tu próximo look.',
         cta: 'Guardar publicación',
-        image: '/src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
+        image: './src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
       },
       {
         title: 'Envíos Guayaquil',
@@ -136,7 +136,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Entregas el mismo día dentro de la ciudad y envíos seguros a todo Ecuador.',
         cta: 'Escribir al WhatsApp',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
     ],
     catalogTitle: 'Catálogo Web · Brisa Boutique',
@@ -151,7 +151,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Top + pantalón fresco en tonos arena y menta. Tallas S a L.',
         accentBg: '#9DF3E2',
-        image: '/src/assets/images/niche_ropa_boutique_1796717868439.jpg',
+        image: './src/assets/images/niche_ropa_boutique_1796717868439.jpg',
       },
       {
         id: 'ropa-2',
@@ -161,7 +161,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Cartera tejida con asas y pañuelo satinado en tonos pasteles.',
         accentBg: '#EB9DFF',
-        image: '/src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
+        image: './src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
       },
       {
         id: 'ropa-3',
@@ -171,7 +171,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Empaque personalizado con lazo y tarjeta dedicatoria incluida.',
         accentBg: '#FFE5D0',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
     ],
   },
@@ -181,7 +181,7 @@ export const NICHES: NicheExample[] = [
     brandName: 'Aura Glow Studio',
     handle: '@auraglow.gye',
     city: 'Guayaquil',
-    image: '/src/assets/images/niche_belleza_studio_1796717868564.jpg',
+    image: './src/assets/images/niche_belleza_studio_1796717868564.jpg',
     imageAlt:
       'Sérums faciales, rodillo de cuarzo rosa y cremas hidratantes para Aura Glow Studio',
     palette: ['#EB9DFF', '#FF78C4', '#FFE5D0', '#0E1238'],
@@ -202,7 +202,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Turnos disponibles esta semana para skincare, lifting y laminado. Elige tu hora favorita sin demoras.',
         cta: 'Reservar por WhatsApp',
-        image: '/src/assets/images/niche_belleza_studio_1796717868564.jpg',
+        image: './src/assets/images/niche_belleza_studio_1796717868564.jpg',
       },
       {
         title: 'Antes y Después',
@@ -213,7 +213,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Resultado natural en 50 minutos con bruma hidratante y diseño de cejas personalizado.',
         cta: 'Ver precios en web',
-        image: '/src/assets/images/belleza_tratamiento_real_1796718261395.jpg',
+        image: './src/assets/images/belleza_tratamiento_real_1796718261395.jpg',
       },
       {
         title: 'Kit Regalo Glow',
@@ -224,7 +224,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Sorprende con nuestros kits de cuidado facial en caja decorada.',
         cta: 'Pedir por DM',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
     ],
     catalogTitle: 'Página Web · Aura Glow Studio',
@@ -239,7 +239,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Kit iluminador de rosa mosqueta con rodillo de cuarzo natural.',
         accentBg: '#EB9DFF',
-        image: '/src/assets/images/niche_belleza_studio_1796717868564.jpg',
+        image: './src/assets/images/niche_belleza_studio_1796717868564.jpg',
       },
       {
         id: 'bel-2',
@@ -249,7 +249,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Visagismo personalizado + hidratación facial con agua de rosas.',
         accentBg: '#FFE5D0',
-        image: '/src/assets/images/belleza_tratamiento_real_1796718261395.jpg',
+        image: './src/assets/images/belleza_tratamiento_real_1796718261395.jpg',
       },
       {
         id: 'bel-3',
@@ -259,7 +259,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Empaque pastel listo para regalo con tarjeta de bienvenida.',
         accentBg: '#9DF3E2',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
     ],
   },
@@ -269,7 +269,7 @@ export const NICHES: NicheExample[] = [
     brandName: 'Sol & Perla',
     handle: '@solyperla.ec',
     city: 'Guayaquil',
-    image: '/src/assets/images/niche_accesorios_jewelry_1796717867732.jpg',
+    image: './src/assets/images/niche_accesorios_jewelry_1796717867732.jpg',
     imageAlt:
       'Argollas doradas y collar de perla minimalista sobre plato cerámico para Sol & Perla',
     palette: ['#FFE5D0', '#5CE1E6', '#0E1238', '#FF78C4'],
@@ -290,7 +290,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Combina 3 pares de argollas y collares en acero inoxidable por solo $18.',
         cta: 'Armar mi combo',
-        image: '/src/assets/images/niche_accesorios_jewelry_1796717867732.jpg',
+        image: './src/assets/images/niche_accesorios_jewelry_1796717867732.jpg',
       },
       {
         title: 'Estilo Verano',
@@ -301,7 +301,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Complementos ligeros pensados para combinar con tu cartera y gafas.',
         cta: 'Ver catálogo',
-        image: '/src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
+        image: './src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
       },
       {
         title: 'Empaque Regalo',
@@ -312,7 +312,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Cada pedido incluye caja protectora y tarjeta personalizada sin costo adicional.',
         cta: 'Pedir para regalo',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
     ],
     catalogTitle: 'Catálogo Web · Sol & Perla',
@@ -326,7 +326,7 @@ export const NICHES: NicheExample[] = [
         tag: 'Acero',
         description: 'No se oscurecen con el agua ni irritan la piel.',
         accentBg: '#FFE5D0',
-        image: '/src/assets/images/niche_accesorios_jewelry_1796717867732.jpg',
+        image: './src/assets/images/niche_accesorios_jewelry_1796717867732.jpg',
       },
       {
         id: 'acc-2',
@@ -335,7 +335,7 @@ export const NICHES: NicheExample[] = [
         tag: 'Nuevo',
         description: 'Accesorios combinados para días de sol y salidas.',
         accentBg: '#9DF3E2',
-        image: '/src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
+        image: './src/assets/images/feed_lifestyle_styling_1796718260944.jpg',
       },
       {
         id: 'acc-3',
@@ -344,7 +344,7 @@ export const NICHES: NicheExample[] = [
         tag: 'Regalo',
         description: 'Incluye tarjeta dedicatoria y lazo satinado.',
         accentBg: '#EB9DFF',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
     ],
   },
@@ -354,7 +354,7 @@ export const NICHES: NicheExample[] = [
     brandName: 'Dulce Mesa GYE',
     handle: '@dulcemesa.gye',
     city: 'Guayaquil',
-    image: '/src/assets/images/niche_servicios_bocaditos_1796717869044.jpg',
+    image: './src/assets/images/niche_servicios_bocaditos_1796717869044.jpg',
     imageAlt:
       'Caja regalo de bocaditos artesanales con alfajores y tartaletas de Dulce Mesa GYE',
     palette: ['#9DF3E2', '#FF78C4', '#0E1238', '#8F6BFF'],
@@ -375,7 +375,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'El paquete favorito para cumpleaños y reuniones en oficina. Elige tus 4 sabores.',
         cta: 'Cotizar caja',
-        image: '/src/assets/images/niche_servicios_bocaditos_1796717869044.jpg',
+        image: './src/assets/images/niche_servicios_bocaditos_1796717869044.jpg',
       },
       {
         title: 'Empaque Corporativo',
@@ -386,7 +386,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Presentación cuidada con lazo y dedicatoria para clientes y colaboradores.',
         cta: 'Solicitar proforma',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
       {
         title: 'Pedidos en 1 clic',
@@ -397,7 +397,7 @@ export const NICHES: NicheExample[] = [
         caption:
           'Revisa sabores y precios al instante desde tu celular sin esperar cotización.',
         cta: 'Apartar fecha',
-        image: '/src/assets/images/solucion_web_movil_1796718262069.jpg',
+        image: './src/assets/images/solucion_web_movil_1796718262069.jpg',
       },
     ],
     catalogTitle: 'Página Web · Dulce Mesa GYE',
@@ -412,7 +412,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Mix de alfajores, tartaletas y dulces recién horneados.',
         accentBg: '#9DF3E2',
-        image: '/src/assets/images/niche_servicios_bocaditos_1796717869044.jpg',
+        image: './src/assets/images/niche_servicios_bocaditos_1796717869044.jpg',
       },
       {
         id: 'ser-2',
@@ -422,7 +422,7 @@ export const NICHES: NicheExample[] = [
         description:
           'Presentación premium lista para regalar o servir en eventos.',
         accentBg: '#FFE5D0',
-        image: '/src/assets/images/feed_entrega_empaque_1796718260546.jpg',
+        image: './src/assets/images/feed_entrega_empaque_1796718260546.jpg',
       },
       {
         id: 'ser-3',
@@ -432,7 +432,7 @@ export const NICHES: NicheExample[] = [
         description:
           '100 bocaditos variados + organización visual en Guayaquil.',
         accentBg: '#EB9DFF',
-        image: '/src/assets/images/clic_social_hero_studio_1796717869520.jpg',
+        image: './src/assets/images/clic_social_hero_studio_1796717869520.jpg',
       },
     ],
   },
